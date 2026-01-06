@@ -1,0 +1,45 @@
+body {
+    background-image: url(../image/background.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+h1 {
+    margin-bottom: 20px;
+}
+#container {
+    margin: auto;
+    width: 90%;
+    max-width: 800px;
+}
+table {
+    margin: 20px auto;
+}
+td {
+    border: 1px solid #000;
+    padding: 10px;
+    width: 40px;
+    height: 40px;
+}
+.celle {
+    background: #f9f9f9;
+}
+#output {
+    margin-top: 20px;
+}
+#output input {
+    padding: 5px;
+    width: 100px;
+}
+#output button {
+    padding: 5px 10px;
+    margin-left: 5px;
+}
+#risultato {
+    margin-top: 20px;
+    font-weight: bold;
+    color: white;
+}
